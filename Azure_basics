@@ -1,0 +1,43 @@
+1. Azure does not have a separate Internet Gateway like AWS. Azure provides a system route called Internet.
+C:\Users\amohite\Downloads
+
+
+
+1. EC2 Instance  Virtual Machine.
+2. VPC           VNet
+3. AMI           VM Image
+4. Security Group NSG
+5. Amazon EBS Azure Managed Disks.
+6. Microsoft Entra ID / Azure RBAC.
+
+
+
+Azure deployment
+Azure monitoring
+AKS
+AWS IAM	
+Microsoft Entra ID / Azure RBAC
+
+
+
+
+Azure Managed Disk:
+
+1. Premium SSD: provides high performance.
+2. Standard SSD: Standard SSD provides balanced performance at lower cost.
+3. Standard HDD: Standard HDD is used for low-cost storage.
+4. Ultra Disk: Ultra Disk provides extremely high IOPS and low latency for critical workloads.
+
+
+Types of Azure VM Images:
+
+1. Platform Images (Marketplace Images)
+- This image created by azure.
+- Example: Ubuntu, Windows Server, Red Hat.
+
+2. Custom Images
+- Created from your own configured VM. it is reusable.
+
+3. Shared Images
+- Custom images shared across multiple VMs and regions.
+
